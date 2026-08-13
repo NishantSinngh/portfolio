@@ -325,7 +325,7 @@ function App() {
 
           <a
             href="/Nishant_Singh.pdf"
-            download="Nishant_Singh_Resume.pdf"
+            download="Nishant_Singh.pdf"
             onClick={closeMenu}
           >
             Download Resume ↗
